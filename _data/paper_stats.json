@@ -1,31 +1,31 @@
 {
   "github": {
-    "s-tian/VISTA": 34,
+    "s-tian/VISTA": 35,
     "coltonstearns/SpOT": 30,
     "TRI-ML/road": 15,
     "cvlab-columbia/zero123": 3069,
     "zubair-irshad/NeRF-MAE": 106,
-    "TRI-ML/recgen": 227,
+    "TRI-ML/recgen": 229,
     "arhanjain/PolaRiS": 252,
     "TRI-ML/refine": 7,
     "cameronosmith/bind": 11,
     "TRI-ML/OctMAE": 33,
-    "xiaochy/H2RBench": 9,
+    "xiaochy/H2RBench": 10,
     "TRI-ML/raiden": 93,
-    "physical-superintelligence-lab/Humanoid-Everyday": 174,
-    "sh8/ZeroGrasp": 102,
+    "physical-superintelligence-lab/Humanoid-Everyday": 176,
+    "sh8/ZeroGrasp": 103,
     "zubair-irshad/shapo": 197,
     "zubair-irshad/NeO-360": 247,
     "zakharos/DPOD": 58,
     "woven-planet/DiffusionNOCS": 41,
     "ilics/homebrewdb": 29,
-    "nepfaff/scenesmith": 658,
-    "dcharatan/millivid": 117,
+    "nepfaff/scenesmith": 660,
+    "dcharatan/millivid": 118,
     "tri-ml/vidar": 639,
     "cgumbsch/Demo2Reward": 0,
     "TRI-ML/sdflabel": 163,
     "robot-learning-freiburg/CARTO": 25,
-    "PointsCoder/OpenReal2Sim": 243,
+    "PointsCoder/OpenReal2Sim": 244,
     "TRI-ML/vidar": 639,
     "nepfaff/steerable-scene-generation": 88
   },
@@ -79,5 +79,5 @@
     "h2rbench: a real-to-sim benchmark for evaluating human-to-robot transfer": 0,
     "uniflow: a unified multi-modal policy for robot manipulation": 0
   },
-  "updated": "2026-11-22T04:05:01.679Z"
+  "updated": "2026-11-29T04:39:24.537Z"
 }
