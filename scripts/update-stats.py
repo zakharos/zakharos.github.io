@@ -23,7 +23,13 @@ def fetch_citations():
 
     citations = {}
     for pub in author.get("publications", []):
-        filled_pub = scholarly.fill(pub)
+        try:
+            filled_pub = scholarly.fill(pub)
+        except Exception as e:
+            # Scholar throttles per-paper requests; the profile listing already
+            # carries title + citation count, so fall back to it.
+            print(f"  (fill failed: {type(e).__name__}; using profile data)")
+            filled_pub = pub
         title = filled_pub.get("bib", {}).get("title", "").lower().strip().rstrip(".").strip()
         num_citations = filled_pub.get("num_citations", 0)
         if title:
