@@ -5,6 +5,8 @@
 "Zhang":
   - firstname: ["Mingtong", "Mingtong Zhang"]
     url: https://robo-alex.github.io/
+  - firstname: ["Jianing", "Jianing Zhang"]
+    url: https://jianingnz.github.io/
 
 "Arora":
   - firstname: ["Kanav", "Kanav Arora"]
@@ -35,6 +37,8 @@
     url: https://yuewang.xyz/
   - firstname: ["Zehao", "Zehao Wang"]
     url: https://homes.esat.kuleuven.be/~zwang/
+  - firstname: ["Yu-Xiong", "Yu-Xiong Wang"]
+    url: https://yxw.web.illinois.edu/
 
 "Gupta":
   - firstname: ["Abhishek", "Abhishek Gupta"]
@@ -465,3 +469,51 @@
 "Cai":
 - firstname: ["Yancheng", "Yancheng Cai"]
   url: https://caiyancheng.github.io/academic.html
+
+"Jangir":
+- firstname: ["Yash", "Yash Jangir"]
+  url: https://offjangir.github.io/
+
+"Zabounidis":
+- firstname: ["Renos", "Renos Zabounidis"]
+  url: https://renos.github.io/
+
+"Bisk":
+- firstname: ["Yonatan", "Yonatan Bisk"]
+  url: https://yonatanbisk.com/
+
+"Bharadhwaj":
+- firstname: ["Homanga", "Homanga Bharadhwaj"]
+  url: https://homangab.github.io/
+
+"Dong":
+- firstname: ["Jiahua", "Jiahua Dong"]
+  url: https://dongjiahua.github.io/
+
+"Bagchi":
+- firstname: ["Anurag", "Anurag Bagchi"]
+  url: https://miccooper9.github.io/
+
+"Hebert":
+- firstname: ["Martial", "Martial Hebert"]
+  url: https://www.cs.cmu.edu/~hebert/
+
+"Ren":
+- firstname: ["Robert", "Robert Ren"]
+  url: https://robertren1122.github.io/
+
+"Bronars":
+- firstname: ["Matthew", "Matthew Bronars"]
+  url: https://mbronars.github.io/
+
+"Zhu":
+- firstname: ["He", "He Zhu"]
+  url: https://ada4321.github.io/
+
+"Tang":
+- firstname: ["Yikai", "Yikai Tang"]
+  url: https://wintermelooooo.github.io/
+
+"Fragkiadaki":
+- firstname: ["Katerina", "Katerina Fragkiadaki"]
+  url: https://www.cs.cmu.edu/~katef/
