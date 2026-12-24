@@ -19,7 +19,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a Senior Research Scientist and Technical Lead at [Toyota Research Institute](https://www.tri.global/). My research goal is to build intelligent systems with a reliable 3D understanding of the physical world — so they can reconstruct it, generate it, and act in it. 
+I am a Research Lead and Manager at [Toyota Research Institute](https://www.tri.global/). My research goal is to build intelligent systems with a reliable 3D understanding of the physical world — so they can reconstruct it, generate it, and act in it. 
 
 My research spans <a href="/publications/#3d-reconstruction" class="keyword">3D reconstruction</a>, <a href="/publications/#generative-modeling" class="keyword">generative modeling</a>, <a href="/publications/#neural-representations" class="keyword">neural representations</a>, <a href="/publications/#world-models" class="keyword">world models</a>, and <a href="/publications/#sim2real" class="keyword">sim-to-real</a>, with a strong focus on generalization and real-world transfer across robotics and autonomous driving.
 

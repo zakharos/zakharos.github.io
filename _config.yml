@@ -8,7 +8,7 @@ middle_name:
 last_name: Zakharov
 email: sergey.zakharov.ml@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Sergey Zakharov - Senior Research Scientist at Toyota Research Institute. Research in 3D reconstruction, generative modeling, and robotics.
+  Sergey Zakharov - Research Lead and Manager at Toyota Research Institute. Research in 3D reconstruction, generative modeling, and robotics.
 # footer_text: >
 #   Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 #   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
